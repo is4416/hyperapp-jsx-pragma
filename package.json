@@ -4,6 +4,7 @@
     "description": "Pragma for using jsx with hyperapp",
     "main": "index.js",
     "module": "index.js",
+    "types": "index.d.ts",
     "type": "module",
     "unpkg": "dist.js",
     "scripts": {
